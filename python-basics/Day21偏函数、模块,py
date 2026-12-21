@@ -1,0 +1,12 @@
+#扩展练习
+#练习一:用 partial 把 int 的 base 固定成 2，写 int2：
+import functools
+int2 = functools.partial(int, base=2)
+print(int2('1010'))    # 期望 10
+print(int2('1111'))    # 期望 15
+
+#练习二:写一个函数 power(base, exp)，用 partial 造一个“固定平方”的函数：
+def power(x, exp):
+    return x ** exp
+square = functools.partial(power, exp=2)
+print(square(5))       # 期望 25
