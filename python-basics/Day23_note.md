@@ -7,7 +7,7 @@
 要想改成自己的搜索目录有两种方法:1. 直接修改`sys.path`:sys.path.append('路径') 2. 设置环境变量`PYTHONPATH`
 5. PIL 是模块名，Pillow 是包名，装 pillow、导入 PIL
 6. `sys.path` 是模块搜索路径列表，site-packages 在里面，PIL 就住那儿
-6. import 只按 sys.path 找，不是“电脑上有就能用”
+7. import 只按 sys.path 找，不是“电脑上有就能用”
 
 **疑难点**
 1. 为什么用 `python -m pip` 不用直接 `pip`？
